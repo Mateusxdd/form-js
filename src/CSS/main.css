@@ -1,0 +1,11 @@
+main{  
+
+}
+.Fundo-f{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#img-fundo{
+    height: 700px;
+}
